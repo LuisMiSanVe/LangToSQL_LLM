@@ -2,7 +2,7 @@
 
 <img src="https://github.com/LuisMiSanVe/LuisMiSanVe/blob/main/Resources/LangToSQL/LangToSQLLLM_banner.png" style="width: 100%; height: auto;" alt="LangToSQL LLM Banner">
 
-# 🤖 AI Model for PostgreSQL queries
+# 🤖 LangToSQL LLM | AI Model for PostgreSQL queries
 [![image](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![image](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)](https://www.newtonsoft.com/json)
 [![image](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)](https://code.visualstudio.com/)
@@ -20,6 +20,11 @@
 >- [Android](https://github.com/LuisMiSanVe/GeminiLiteSQL/tree/main)
 
 The AI model has been trained for turning natural language to PostgreSQL queries.
+
+>[!NOTE]
+>Thank you to [True Performance Network (TPN)](https://trueperformancenetwork.com/) for providing benchmarking credits to evaluate LangToSQL through [TPN Bench](https://bench.trueperformancenetwork.com/).
+>
+>**Benchmark:** ARC-Challenge
 
 ## 📝 Technology Explanation
 This model uses [Gwen Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct) as a base and then is fine tuned with [Spider](https://yale-lily.github.io/spider) datasets.
@@ -68,4 +73,14 @@ The version number will follow this format: \
   - [llama.cpp](https://github.com/ggml-org/llama.cpp)
   - [Gwen Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct)
   - [Spider](https://yale-lily.github.io/spider)
+  - [TPN Bench](https://bench.trueperformancenetwork.com/)
 - Recommended IDE: [VS Code](https://code.visualstudio.com/)
+
+<details>
+  <summary>⚠ AI-generated content</summary>
+  This repository includes AI generated code, which has been entirely <b>checked and verified</b> with the goal of learning different technologies and how to use them.
+
+  The README files are hand-written after understanding and checking the AI generated code.
+
+  This note only applies to repositories with large quantity of AI generated content.
+</details>

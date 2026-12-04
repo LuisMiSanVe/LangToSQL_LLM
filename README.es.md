@@ -2,7 +2,7 @@
 
 <img src="https://github.com/LuisMiSanVe/LuisMiSanVe/blob/main/Resources/LangToSQL/LangToSQLLLM_banner.png" style="width: 100%; height: auto;" alt="LangToSQL LLM Banner">
 
-# 🤖 Modelo de IA para sentencias PostgreSQL
+# 🤖 LangToSQL LLM | Modelo de IA para sentencias PostgreSQL
 [![image](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![image](https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white)](https://www.newtonsoft.com/json)
 [![image](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)](https://code.visualstudio.com/)
@@ -20,6 +20,11 @@
 >- [Android](https://github.com/LuisMiSanVe/GeminiLiteSQL/tree/main)
 
 El modelo de IA ha sido entrenado para convertir lenguaje natural a sentencias de PostgreSQL.
+
+>[!NOTE]
+>Gracias a [True Performance Network (TPN)](https://trueperformancenetwork.com/) por darme créditos de benchmarking para evaluar LangToSQL desde [TPN Bench](https://bench.trueperformancenetwork.com/).
+>
+>**Benchmark:** ARC-Challenge
 
 ## 📝 Explicación de Tecnología
 El modelo usa [Gwen Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct) de base y refinado con los datasets de [Spider](https://yale-lily.github.io/spider).
@@ -68,4 +73,14 @@ El número de la versión seguirá este formato: \
   - [llama.cpp](https://lmstudio.ai/)
   - [Gwen Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct)
   - [Spider](https://yale-lily.github.io/spider)
+  - [TPN Bench](https://bench.trueperformancenetwork.com/)
 - IDE Recomendado: [VS Code](https://code.visualstudio.com/)
+
+<details>
+  <summary>⚠ Contenido generado por IA</summary>
+  Este repositorio contiene código generado por IA, el cual es completamente <b>revisado y verificado</b> con la finalidad de aprender diferentes tecnologías y las formas de usarlas.
+
+  Los archivos README (LEEME) están escritos a mano despues de comprender y revisar el código generado por IA.
+
+  Esta nota solo aplica a aquellos repositorios con una gran cantidad de contenido generado por IA.
+</details>
