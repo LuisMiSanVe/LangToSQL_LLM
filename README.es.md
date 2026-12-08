@@ -24,7 +24,10 @@ El modelo de IA ha sido entrenado para convertir lenguaje natural a sentencias d
 >[!NOTE]
 >Gracias a [True Performance Network (TPN)](https://trueperformancenetwork.com/) por darme créditos de benchmarking para evaluar LangToSQL desde [TPN Bench](https://bench.trueperformancenetwork.com/).
 >
->**Benchmark:** ARC-Challenge
+>**Detalles:**\
+>Benchmark: ARC-Challenge\
+>GPU: NVIDIA L4\
+>**Resultados:** 43.4% ±1.4%
 
 ## 📝 Explicación de Tecnología
 El modelo usa [Gwen Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct) de base y refinado con los datasets de [Spider](https://yale-lily.github.io/spider).

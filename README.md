@@ -24,7 +24,10 @@ The AI model has been trained for turning natural language to PostgreSQL queries
 >[!NOTE]
 >Thank you to [True Performance Network (TPN)](https://trueperformancenetwork.com/) for providing benchmarking credits to evaluate LangToSQL through [TPN Bench](https://bench.trueperformancenetwork.com/).
 >
->**Benchmark:** ARC-Challenge
+>**Details:**\
+>Benchmark: ARC-Challenge\
+>GPU: NVIDIA L4\
+>**Results:** 43.4% ±1.4%
 
 ## 📝 Technology Explanation
 This model uses [Gwen Coder](https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct) as a base and then is fine tuned with [Spider](https://yale-lily.github.io/spider) datasets.
